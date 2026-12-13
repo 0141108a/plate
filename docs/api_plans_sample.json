@@ -1,0 +1,14 @@
+{
+  "_comment": "One item of GET <COLLECTION_HOST>/api/v1/plans (MockAPI `plans` resource, see docs/SETUP.md). POST/PUT send the same fields; the server adds `id`.",
+  "id": "1",
+  "dishId": "fake-fried-rice",
+  "dishTitle": "Chicken fried rice",
+  "dishCategory": "Rice",
+  "thumbnailUrl": null,
+  "weekday": 1,
+  "slot": "lunch",
+  "timeLabel": "13:00",
+  "estimatedCostKzt": 1800,
+  "note": "Between lectures",
+  "status": "planned"
+}

@@ -1,0 +1,427 @@
+{
+  "@@locale": "en",
+  "appTitle": "PLATE",
+  "loginHeadline": "Food that fits student life",
+  "loginIntro": "Tell PLATE once about your budget, kitchen and week. It suggests dishes and builds a plan around your free time. You decide what to cook — PLATE never claims to know what you ate.",
+  "username": "Username",
+  "password": "Password",
+  "requiredField": "{label} is required",
+  "@requiredField": {
+    "placeholders": {
+      "label": { "type": "String" }
+    }
+  },
+  "signIn": "Sign in",
+  "loginDemoHint": "Demo mode: sign in with demo / demo. PLATE suggests meals for your budget and schedule — it is not a food diary.",
+  "onboardingTitleNew": "Set up PLATE",
+  "onboardingTitleEdit": "Edit preferences",
+  "onboardingIntro": "Set this once. PLATE uses it to suggest dishes that fit your money, kitchen and week.",
+  "weeklyBudgetLabel": "Weekly budget (KZT)",
+  "weeklyBudgetError": "Enter a weekly budget above zero",
+  "allergiesLabel": "Allergies (comma separated, optional)",
+  "allergiesHint": "peanut, milk",
+  "dietPreferenceLabel": "Diet preference",
+  "kitchenAccessLabel": "Kitchen access",
+  "mealsPerDayLabel": "Meals per day",
+  "dietUnrestricted": "No restrictions",
+  "dietHalal": "Halal",
+  "dietVegetarian": "Vegetarian",
+  "dietVegan": "Vegan",
+  "kitchenDorm": "Dorm kitchen",
+  "kitchenMicrowave": "Microwave only",
+  "kitchenCanteen": "Canteen only",
+  "cookUpTo": "I can cook for up to {minutes} minutes",
+  "@cookUpTo": {
+    "placeholders": {
+      "minutes": { "type": "int" }
+    }
+  },
+  "minutesShort": "{minutes} min",
+  "@minutesShort": {
+    "placeholders": {
+      "minutes": { "type": "int" }
+    }
+  },
+  "slotBreakfast": "Breakfast",
+  "slotLunch": "Lunch",
+  "slotDinner": "Dinner",
+  "slotSnack": "Snack",
+  "timeFormatError": "Use HH:mm, e.g. 13:00",
+  "busyBlocksTitle": "Busy blocks in my week",
+  "busyBlocksHint": "Lectures and shifts. PLATE only uses these to spot plan clashes — it does not read your calendar.",
+  "busyWeekdayLabel": "Weekday",
+  "busyScreenLabel": "Label",
+  "busyFromLabel": "From",
+  "busyToLabel": "To",
+  "busyAddButton": "Add busy block",
+  "busyRemoveTooltip": "Remove busy block",
+  "busyDefaultLabel": "Busy",
+  "busyTimeError": "Busy slot times must use HH:mm",
+  "startWithPlate": "Start with PLATE",
+  "saveChanges": "Save changes",
+  "weekday1": "Monday",
+  "weekday2": "Tuesday",
+  "weekday3": "Wednesday",
+  "weekday4": "Thursday",
+  "weekday5": "Friday",
+  "weekday6": "Saturday",
+  "weekday7": "Sunday",
+  "weekdayShort1": "Mon",
+  "weekdayShort2": "Tue",
+  "weekdayShort3": "Wed",
+  "weekdayShort4": "Thu",
+  "weekdayShort5": "Fri",
+  "weekdayShort6": "Sat",
+  "weekdayShort7": "Sun",
+  "settingsTitle": "Settings",
+  "yourSetup": "Your setup",
+  "setupBudget": "Weekly budget: {amount} KZT",
+  "@setupBudget": {
+    "placeholders": {
+      "amount": { "type": "int" }
+    }
+  },
+  "setupDiet": "Diet: {diet}",
+  "@setupDiet": {
+    "placeholders": {
+      "diet": { "type": "String" }
+    }
+  },
+  "setupKitchen": "Kitchen: {kitchen}",
+  "@setupKitchen": {
+    "placeholders": {
+      "kitchen": { "type": "String" }
+    }
+  },
+  "setupCookLimit": "Cooking time limit: {minutes} min",
+  "@setupCookLimit": {
+    "placeholders": {
+      "minutes": { "type": "int" }
+    }
+  },
+  "setupAllergies": "Allergies: {allergies}",
+  "@setupAllergies": {
+    "placeholders": {
+      "allergies": { "type": "String" }
+    }
+  },
+  "setupMealTimes": "Meals: {breakfast} · {lunch} · {dinner}",
+  "@setupMealTimes": {
+    "placeholders": {
+      "breakfast": { "type": "String" },
+      "lunch": { "type": "String" },
+      "dinner": { "type": "String" }
+    }
+  },
+  "setupBusyLine": "Busy {weekday} {start}–{end} ({label})",
+  "@setupBusyLine": {
+    "placeholders": {
+      "weekday": { "type": "String" },
+      "start": { "type": "String" },
+      "end": { "type": "String" },
+      "label": { "type": "String" }
+    }
+  },
+  "editPreferencesButton": "Edit budget, diet and schedule",
+  "themeTitle": "Theme",
+  "themeSystem": "System",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "languageTitle": "Language",
+  "languageSystem": "System",
+  "languageEnglish": "English",
+  "languageRussian": "Русский",
+  "aboutPlate": "About PLATE",
+  "signOut": "Sign out",
+  "signOutTitle": "Sign out?",
+  "signOutBody": "Your plan stays on the server. You will need to sign in again.",
+  "cancel": "Cancel",
+  "removeAction": "Remove",
+  "removeFromPlanTitle": "Remove from plan?",
+  "removeFromPlanBody": "“{title}” will be removed from your plan.",
+  "@removeFromPlanBody": {
+    "placeholders": {
+      "title": { "type": "String" }
+    }
+  },
+  "removeFromTodayBody": "“{title}” will be removed from today.",
+  "@removeFromTodayBody": {
+    "placeholders": {
+      "title": { "type": "String" }
+    }
+  },
+  "aboutBody": "Meal suggestions and a weekly plan for students, by budget, schedule and free time. PLATE does not track what you ate.",
+  "aboutVersion": "Version",
+  "aboutBuild": "Build",
+  "aboutMode": "Mode",
+  "modeFakes": "FAKES (offline demo)",
+  "modeReal": "REAL APIs",
+  "aboutEnvironment": "Environment",
+  "aboutCatalogueHost": "Catalogue host",
+  "aboutCollectionHost": "Collection host",
+  "aboutAuthHost": "Auth host",
+  "searchDishesLabel": "Search dishes",
+  "searchDishesHint": "pasta, chicken, …",
+  "filterAll": "All",
+  "filterHalal": "Halal*",
+  "filterVegetarian": "Vegetarian*",
+  "filterVegan": "Vegan*",
+  "offlineCopySaved": "Offline copy · saved {age}",
+  "@offlineCopySaved": {
+    "placeholders": {
+      "age": { "type": "String" }
+    }
+  },
+  "ageJustNow": "just now",
+  "ageMinutes": "{minutes} min ago",
+  "@ageMinutes": {
+    "placeholders": {
+      "minutes": { "type": "int" }
+    }
+  },
+  "ageHours": "{hours} h ago",
+  "@ageHours": {
+    "placeholders": {
+      "hours": { "type": "int" }
+    }
+  },
+  "ageDays": "{days} d ago",
+  "@ageDays": {
+    "placeholders": {
+      "days": { "type": "int" }
+    }
+  },
+  "noDishesFilter": "No dishes match this filter yet.",
+  "noDishesForQuery": "Nothing found for “{query}”. Try another word.",
+  "@noDishesForQuery": {
+    "placeholders": {
+      "query": { "type": "String" }
+    }
+  },
+  "clearSearch": "Clear search",
+  "retry": "Retry",
+  "costKztShort": "{amount} KZT",
+  "@costKztShort": {
+    "placeholders": {
+      "amount": { "type": "int" }
+    }
+  },
+  "howToCook": "How to cook",
+  "ingredientsTitle": "Ingredients",
+  "addToMyPlan": "Add to my plan",
+  "copyAsText": "Copy as text",
+  "dishCopied": "Dish copied as text",
+  "costNotEstimated": "Cost: not estimated for this dish",
+  "costAbout": "About {amount} KZT",
+  "@costAbout": {
+    "placeholders": {
+      "amount": { "type": "int" }
+    }
+  },
+  "timeNotEstimated": "Cooking time: not estimated for this dish",
+  "timeAbout": "About {minutes} min to cook",
+  "@timeAbout": {
+    "placeholders": {
+      "minutes": { "type": "int" }
+    }
+  },
+  "dietCheckIngredients": "Diet: check ingredients",
+  "dietHalalByIngredients": "halal by ingredients",
+  "dietVegetarianByIngredients": "vegetarian by ingredients",
+  "dietVeganByIngredients": "vegan by ingredients",
+  "dishDisclaimer": "A suggestion from PLATE, not a record of what you ate. Diet labels are by ingredients — check for your allergies.",
+  "shareDishTitle": "PLATE suggestion: {title}",
+  "@shareDishTitle": {
+    "placeholders": {
+      "title": { "type": "String" }
+    }
+  },
+  "shareCategory": "Category: {category}",
+  "@shareCategory": {
+    "placeholders": {
+      "category": { "type": "String" }
+    }
+  },
+  "shareArea": "Area: {area}",
+  "@shareArea": {
+    "placeholders": {
+      "area": { "type": "String" }
+    }
+  },
+  "shareCost": "Estimated cost: {amount} KZT",
+  "@shareCost": {
+    "placeholders": {
+      "amount": { "type": "int" }
+    }
+  },
+  "shareCookTime": "Cooking time: about {minutes} min",
+  "@shareCookTime": {
+    "placeholders": {
+      "minutes": { "type": "int" }
+    }
+  },
+  "shareIngredients": "Ingredients: {ingredients}",
+  "@shareIngredients": {
+    "placeholders": {
+      "ingredients": { "type": "String" }
+    }
+  },
+  "shareDisclaimer": "A suggestion from PLATE, not a food diary entry.",
+  "errorNoConnection": "No connection. Check your network and try again.",
+  "errorUnauthorized": "Your session has expired. Please sign in again.",
+  "errorNotFound": "We could not find that. It may have been removed.",
+  "errorServer": "The server is having problems ({status}). Try again in a moment.",
+  "@errorServer": {
+    "placeholders": {
+      "status": { "type": "int" }
+    }
+  },
+  "errorBadResponse": "The server sent something we could not read.",
+  "wrongCredentials": "Wrong username or password",
+  "errorBadRequestFallback": "The server rejected the request ({status})",
+  "@errorBadRequestFallback": {
+    "placeholders": {
+      "status": { "type": "int" }
+    }
+  },
+  "todayTitle": "Today · {weekday}",
+  "@todayTitle": {
+    "placeholders": {
+      "weekday": { "type": "String" }
+    }
+  },
+  "todayPlanDisclaimer": "Your planned meals. A plan is a suggestion — PLATE does not know what you ate.",
+  "budgetPlannedWeek": "About {amount} KZT planned this week",
+  "@budgetPlannedWeek": {
+    "placeholders": {
+      "amount": { "type": "int" }
+    }
+  },
+  "budgetLeftInPlan": "{amount} KZT of the weekly budget left in the plan",
+  "@budgetLeftInPlan": {
+    "placeholders": {
+      "amount": { "type": "int" }
+    }
+  },
+  "budgetOverPlan": "This plan is {amount} KZT over your weekly budget",
+  "@budgetOverPlan": {
+    "placeholders": {
+      "amount": { "type": "int" }
+    }
+  },
+  "nothingPlannedToday": "Nothing planned for today yet.",
+  "addMeal": "Add a meal",
+  "adaptTodayButton": "Schedule changed? Adapt today",
+  "ideasForYou": "Ideas for you",
+  "ideasSubtitle": "Ranked by your budget, diet and cooking time.",
+  "noIdeasFit": "No dish fits your preferences yet.",
+  "addToPlanShort": "Add to plan",
+  "statusPlanned": "Planned",
+  "statusSwapped": "Swapped",
+  "statusDropped": "Dropped",
+  "weekPlanEmpty": "Your week plan is empty.",
+  "showingLastPlan": "Showing your last plan. {error}",
+  "@showingLastPlan": {
+    "placeholders": {
+      "error": { "type": "String" }
+    }
+  },
+  "weekSummaryTitle": "This week: about {amount} KZT planned",
+  "@weekSummaryTitle": {
+    "placeholders": {
+      "amount": { "type": "int" }
+    }
+  },
+  "budgetLeftShort": "{amount} KZT of your weekly budget left in the plan",
+  "@budgetLeftShort": {
+    "placeholders": {
+      "amount": { "type": "int" }
+    }
+  },
+  "budgetOverShort": "This plan is {amount} KZT over your weekly budget",
+  "@budgetOverShort": {
+    "placeholders": {
+      "amount": { "type": "int" }
+    }
+  },
+  "copyWeekAsText": "Copy week as text",
+  "weekCopied": "Week plan copied as text",
+  "adaptPlanButton": "My schedule changed — adapt the plan",
+  "shareWeekEmpty": "My PLATE plan is empty this week.",
+  "shareWeekHeader": "My PLATE plan:",
+  "shareWeekDisclaimer": "A plan, not a food diary.",
+  "editPlannedMealTitle": "Edit planned meal",
+  "addToPlanTitle": "Add to plan",
+  "mealFieldLabel": "Meal",
+  "mealRequiredError": "Name the meal",
+  "dayFieldLabel": "Day",
+  "mealSlotFieldLabel": "Meal slot",
+  "timeFieldLabel": "Time (HH:mm)",
+  "timeOutsideWindow": "That time is outside the {slot} window",
+  "@timeOutsideWindow": {
+    "placeholders": {
+      "slot": { "type": "String" }
+    }
+  },
+  "costOptionalLabel": "Estimated cost (KZT, optional)",
+  "costInvalidError": "Enter a non-negative amount",
+  "planStatusLabel": "Plan status",
+  "noteOptionalLabel": "Note (optional)",
+  "planFormDisclaimer": "This only plans the meal. PLATE does not record what you actually ate.",
+  "saveMeal": "Save meal",
+  "couldNotSave": "Could not save. Try again.",
+  "adaptTitle": "Adapt today",
+  "adaptQuestion": "How much free cooking time do you have left today?",
+  "adaptNothingMessage": "Nothing clashes with your busy blocks or the {minutes} minutes you have today, {weekday}.",
+  "@adaptNothingMessage": {
+    "placeholders": {
+      "minutes": { "type": "int" },
+      "weekday": { "type": "String" }
+    }
+  },
+  "setPreferencesFirst": "Set up your preferences first.",
+  "browseDishes": "Browse dishes",
+  "adaptClashHeading": "These planned meals clash with your day:",
+  "suggestedInstead": "Suggested instead: {title}",
+  "@suggestedInstead": {
+    "placeholders": {
+      "title": { "type": "String" }
+    }
+  },
+  "swapToDish": "Swap to this dish",
+  "swappedToSnackbar": "Swapped to {title}",
+  "@swappedToSnackbar": {
+    "placeholders": {
+      "title": { "type": "String" }
+    }
+  },
+  "swapFailed": "Could not save the swap. Try again.",
+  "reasonWithinBudget": "about {amount} KZT, within your per-meal budget",
+  "@reasonWithinBudget": {
+    "placeholders": {
+      "amount": { "type": "int" }
+    }
+  },
+  "reasonOverBudget": "about {amount} KZT (above your per-meal budget)",
+  "@reasonOverBudget": {
+    "placeholders": {
+      "amount": { "type": "int" }
+    }
+  },
+  "reasonCookTime": "about {minutes} min to cook",
+  "@reasonCookTime": {
+    "placeholders": {
+      "minutes": { "type": "int" }
+    }
+  },
+  "reasonFitsDiet": "fits your {diet} preference",
+  "@reasonFitsDiet": {
+    "placeholders": {
+      "diet": { "type": "String" }
+    }
+  },
+  "reasonNewIdea": "A new idea for this week",
+  "navToday": "Today",
+  "navDishes": "Dishes",
+  "navMyPlan": "My plan"
+}

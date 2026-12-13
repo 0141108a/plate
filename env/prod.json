@@ -1,0 +1,10 @@
+{
+  "ENV": "prod",
+  "USE_FAKES": "false",
+  "CATALOGUE_HOST": "themealdb.com",
+  "CATALOGUE_BASE_PATH": "/api/json/v1/1",
+  "AUTH_HOST": "dummyjson.com",
+  "COLLECTION_HOST": "example.mockapi.io",
+  "COLLECTION_BASE_PATH": "/api/v1",
+  "COLLECTION_SCHEME": "https"
+}

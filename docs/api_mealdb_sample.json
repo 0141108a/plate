@@ -1,0 +1,18 @@
+{
+  "_comment": "Shape sample of GET https://www.themealdb.com/api/json/v1/1/search.php?s=chicken — trimmed to the fields PLATE maps. A no-match search answers {\"meals\": null}.",
+  "meals": [
+    {
+      "idMeal": "52772",
+      "strMeal": "Teriyaki Chicken Casserole",
+      "strCategory": "Chicken",
+      "strArea": "Japanese",
+      "strMealThumb": "https://www.themealdb.com/images/media/meals/wvpsxx1468256324.jpg",
+      "strInstructions": "Preheat oven to 350 degrees F. …",
+      "strTags": "Meat,Casserole",
+      "strIngredient1": "soy sauce",
+      "strIngredient2": "water",
+      "strIngredient3": "chicken breasts",
+      "strIngredient4": "rice"
+    }
+  ]
+}
