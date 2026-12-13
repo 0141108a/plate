@@ -11,8 +11,9 @@ keeps the week plan honest when plans change. The interface is in
 English and Russian (Settings → Language). It is **not** a calorie
 tracker: it never asks what was eaten and never claims to know.
 
-Screenshots (capture from the signed release on the emulator into
-`docs/` before the final release):
+Screenshots from the Pixel_7 emulator (fake mode, `USE_FAKES=true`).
+The signed-release About screenshot is captured for the final
+release (see the checklist below):
 
 ![Today](docs/screenshot_today.png) ![Dishes](docs/screenshot_dishes.png)
 
