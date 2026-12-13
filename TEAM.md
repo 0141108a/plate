@@ -56,8 +56,10 @@ $ git shortlog -sn --all
   `demo / demo`). Token stored only via `flutter_secure_storage`;
   a 401 from any API expires the session back to the login gate.
 - **Collection (CRUD):** MockAPI.io project `plate`, resource
-  `plans`, reached at `--dart-define=COLLECTION_HOST=<project-host>`
-  with base path `/api/v1` (fields: dishId, dishTitle, dishCategory,
+  `plans`, base URL
+  `https://6b1df3fc7933f61bef1bcb99.mockapi.io/api/v1`
+  (`--dart-define=COLLECTION_HOST=6b1df3fc7933f61bef1bcb99.mockapi.io`;
+  fields: dishId, dishTitle, dishCategory,
   thumbnailUrl, weekday, slot, timeLabel, estimatedCostKzt, note,
   status). Create it per `docs/SETUP.md`; a local json-server
   fallback (`tool/mock-db.json`, debug http on the emulator) runs

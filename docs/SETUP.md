@@ -24,8 +24,12 @@ keyless). Create the collection backend once:
 3. Run with its host:
 
 ```
-flutter run --dart-define=COLLECTION_HOST=<your-project-host>.mockapi.io
+flutter run --dart-define=COLLECTION_HOST=6b1df3fc7933f61bef1bcb99.mockapi.io
 ```
+
+The live project was created and verified end to end (GET/POST/PUT/
+DELETE on `/api/v1/plans`) on 2026-12-13; base URL:
+`https://6b1df3fc7933f61bef1bcb99.mockapi.io/api/v1`.
 
 Week-12 evidence: take Postman screenshots of one successful call to
 each API (TheMealDB search, DummyJSON login, MockAPI plans GET/POST)

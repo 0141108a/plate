@@ -24,7 +24,7 @@ release (see the checklist below):
 ```
 flutter pub get
 flutter run --dart-define=USE_FAKES=true   # full app, no network; demo / demo
-flutter run --dart-define=COLLECTION_HOST=<your-project-host>.mockapi.io
+flutter run --dart-define=COLLECTION_HOST=6b1df3fc7933f61bef1bcb99.mockapi.io
 flutter build apk --release --split-per-abi --obfuscate --split-debug-info=build/symbols/1.0.0 --dart-define-from-file=env/prod.json
 ```
 
