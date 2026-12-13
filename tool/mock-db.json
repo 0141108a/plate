@@ -1,0 +1,43 @@
+{
+  "plans": [
+    {
+      "id": "1",
+      "dishId": "fake-omelette",
+      "dishTitle": "Cheese omelette",
+      "dishCategory": "Breakfast",
+      "thumbnailUrl": null,
+      "weekday": 1,
+      "slot": "breakfast",
+      "timeLabel": "08:00",
+      "estimatedCostKzt": 900,
+      "note": "Before the 9:00 lecture",
+      "status": "planned"
+    },
+    {
+      "id": "2",
+      "dishId": "fake-fried-rice",
+      "dishTitle": "Chicken fried rice",
+      "dishCategory": "Rice",
+      "thumbnailUrl": null,
+      "weekday": 1,
+      "slot": "lunch",
+      "timeLabel": "13:00",
+      "estimatedCostKzt": 1800,
+      "note": "",
+      "status": "planned"
+    },
+    {
+      "id": "3",
+      "dishId": "fake-pasta",
+      "dishTitle": "Tomato pasta",
+      "dishCategory": "Pasta",
+      "thumbnailUrl": null,
+      "weekday": 2,
+      "slot": "dinner",
+      "timeLabel": "19:00",
+      "estimatedCostKzt": 1200,
+      "note": "",
+      "status": "planned"
+    }
+  ]
+}
